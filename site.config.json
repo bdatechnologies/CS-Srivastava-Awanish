@@ -1,0 +1,21 @@
+{
+  "salt": "AWANISH-23-NIRC-2026",
+  "shards": 64,
+  "candidate": {
+    "name": "CS Srivastava Awanish",
+    "degrees": "FCS | LL.B. | LL.M. | MBA (Fin.) | M.Com.",
+    "ballot": "23",
+    "tagline": "Beyond the Compliance",
+    "photo": "/awanish.jpg",
+    "poster": "/poster.jpg",
+    "manifestoUrl": "https://manifesto.awanish.net",
+    "whatsapp": "919873334481"
+  },
+  "election": {
+    "title": "NIRC of ICSI Election 2026",
+    "day1": "2026-12-17",
+    "day2": "2026-12-18",
+    "start": "08:00",
+    "end": "20:00"
+  }
+}

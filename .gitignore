@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# The raw voter list holds members' mobile numbers and emails: never commit it.
+data/*.xlsx
+
+# local-only helpers
+demo-artifact/
+.claude/

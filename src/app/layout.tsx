@@ -1,0 +1,27 @@
+import type { Metadata, Viewport } from "next";
+import { Plus_Jakarta_Sans } from "next/font/google";
+import "./globals.css";
+
+const font = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], display: "swap" });
+
+const title = "Know Your Polling Booth · NIRC 2026 | CS Srivastava Awanish";
+const description = "Find your ICSI NIRC 2026 polling booth, timing and directions with your ACS / FCS membership number.";
+
+export const metadata: Metadata = {
+  // Set NEXT_PUBLIC_SITE_URL to the live domain so WhatsApp previews show the poster.
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+  title,
+  description,
+  openGraph: { title, description, images: [{ url: "/poster.jpg", width: 1054, height: 1492 }], type: "website" },
+  icons: { icon: "/awanish.jpg" },
+};
+
+export const viewport: Viewport = { themeColor: "#0a2350", width: "device-width", initialScale: 1 };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body className={font.className}>{children}</body>
+    </html>
+  );
+}

@@ -1,0 +1,412 @@
+[
+ {
+  "code": "N-1",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Northern India Regional Office of the ICSI",
+  "address": "ICSI-NIRC Premises, Plot No. 4 Prasad Nagar, New Delhi 110005",
+  "twoDay": true,
+  "lat": 28.6455,
+  "lng": 77.185
+ },
+ {
+  "code": "N-2",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Kasturba Balika Vidyalaya",
+  "address": "Ishwar Nagar, New Delhi 110065",
+  "twoDay": true,
+  "lat": 28.56,
+  "lng": 77.263
+ },
+ {
+  "code": "N-3",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Shyam Lal College",
+  "address": "G T Road Shahdara, Delhi 110032",
+  "twoDay": true,
+  "lat": 28.6765,
+  "lng": 77.296
+ },
+ {
+  "code": "N-4",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Delhi Tuberculosis Association",
+  "address": "9, Institutional Area, Lodhi Road, New Delhi 110003",
+  "twoDay": true,
+  "lat": 28.5885,
+  "lng": 77.227
+ },
+ {
+  "code": "N-5",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Evergreen Public School",
+  "address": "Vasundhara Enclave, Near Dharamshila Hospital, Delhi 110096",
+  "twoDay": true,
+  "lat": 28.604,
+  "lng": 77.317
+ },
+ {
+  "code": "N-6",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Shaheed Bhagat Singh College",
+  "address": "Sheikh Sarai, Phase-II, New Delhi 110017",
+  "twoDay": true,
+  "lat": 28.531,
+  "lng": 77.219
+ },
+ {
+  "code": "N-7",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Deen Dayal Upadhyay College",
+  "address": "Sector-3, Dwarka, New Delhi 110078",
+  "twoDay": true,
+  "lat": 28.605,
+  "lng": 77.04
+ },
+ {
+  "code": "N-8",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Harcourt Butler Sr. Secondary School",
+  "address": "Mandir Marg, Adjoining Birla Mandir, New Delhi 110001",
+  "twoDay": true,
+  "lat": 28.633,
+  "lng": 77.199
+ },
+ {
+  "code": "N-9",
+  "place": "Delhi/New Delhi",
+  "state": "Delhi",
+  "name": "Decent Public School",
+  "address": "H-34, Sector - 3, Rohini, Near Shiv Shakti Mandir (Ayodhya Chowk), Delhi 110085",
+  "twoDay": true,
+  "lat": 28.699,
+  "lng": 77.109
+ },
+ {
+  "code": "N-10",
+  "place": "Gurugram",
+  "state": "Haryana",
+  "name": "Gurugram Chapter of NIRC of the ICSI",
+  "address": "01st Floor, Deenbandhu Sir Chhotu Ram Bhawan, Jharsa Road, Behind Shiv Mandir, Sector-32, Gurugram-122002",
+  "twoDay": true,
+  "lat": 28.444,
+  "lng": 77.051
+ },
+ {
+  "code": "N-11",
+  "place": "Gurugram",
+  "state": "Haryana",
+  "name": "Alpine Convent School",
+  "address": "Site No. 1, Sector 10A, Near CIA Police Station, Gurugram 122001",
+  "twoDay": true,
+  "lat": 28.445,
+  "lng": 76.995
+ },
+ {
+  "code": "N-12",
+  "place": "Gurugram",
+  "state": "Haryana",
+  "name": "Alpine Convent School",
+  "address": "Behind Jalvayu Towers, Block B, Sector- 56, Gurugram 122011",
+  "twoDay": true,
+  "lat": 28.424,
+  "lng": 77.1
+ },
+ {
+  "code": "N-13",
+  "place": "Jaipur",
+  "state": "Rajasthan",
+  "name": "Jaipur Chapter of NIRC of the ICSI",
+  "address": "ICSI House, A-5/A, Institutional Area Jhalana Doongri Jaipur 302004",
+  "twoDay": false,
+  "lat": 26.867,
+  "lng": 75.815
+ },
+ {
+  "code": "N-14",
+  "place": "Jaipur",
+  "state": "Rajasthan",
+  "name": "Malviya Convent School",
+  "address": "Malviya Institutional Area Maharaja Agrasen Marg Sudha Sagar Colony Block A, Malviya Nagar Jaipur 302017",
+  "twoDay": false,
+  "lat": 26.853,
+  "lng": 75.813
+ },
+ {
+  "code": "N-15",
+  "place": "Jaipur",
+  "state": "Rajasthan",
+  "name": "St. Edmund’s School",
+  "address": "Near Buffet House Restaurant, Sector - 5, Jawahar Nagar Jaipur 302004",
+  "twoDay": false,
+  "lat": 26.893,
+  "lng": 75.832
+ },
+ {
+  "code": "N-16",
+  "place": "Jaipur",
+  "state": "Rajasthan",
+  "name": "S S Jain Subodh P G Mahila Mahavidyalaya",
+  "address": "Gate No. 6, Near JVVNL Office, Bhawani Singh Road Rambagh Circle Jaipur 302015",
+  "twoDay": false,
+  "lat": 26.895,
+  "lng": 75.808
+ },
+ {
+  "code": "N-17",
+  "place": "Greater Noida/Noida",
+  "state": "Uttar Pradesh",
+  "name": "SRM Public School",
+  "address": "B-67, Sector 33, Near NTPC Township, Noida, Gautam Budh Nagar 201 301",
+  "twoDay": false,
+  "lat": 28.576,
+  "lng": 77.343
+ },
+ {
+  "code": "N-18",
+  "place": "Greater Noida/Noida",
+  "state": "Uttar Pradesh",
+  "name": "Noida Management Association",
+  "address": "C-20/6A, Sector 62, Noida 201301",
+  "twoDay": false,
+  "lat": 28.625,
+  "lng": 77.364
+ },
+ {
+  "code": "N-19",
+  "place": "Greater Noida/Noida",
+  "state": "Uttar Pradesh",
+  "name": "Ishan Institute of Law",
+  "address": "1A/1, Knowledge Park-1, Opp. Jagat Farm, Greater Noida, 210310",
+  "twoDay": false,
+  "lat": 28.473,
+  "lng": 77.49
+ },
+ {
+  "code": "N-20",
+  "place": "Greater Noida/Noida",
+  "state": "Uttar Pradesh",
+  "name": "St. Teresa School",
+  "address": "Block A, Sector -3, Greater Noida West, 201306",
+  "twoDay": false,
+  "lat": 28.595,
+  "lng": 77.442
+ },
+ {
+  "code": "N-21",
+  "place": "Greater Noida/Noida",
+  "state": "Uttar Pradesh",
+  "name": "Employment Express Verband LLP",
+  "address": "3rd FLOOR, C56A/25, C Block, Phase 2, Industrial Area, Sector 62, Noida, UP 201 309",
+  "twoDay": false,
+  "lat": 28.62,
+  "lng": 77.361
+ },
+ {
+  "code": "N-22",
+  "place": "Ghaziabad",
+  "state": "Uttar Pradesh",
+  "name": "Ghaziabad Chapter of NIRC of ICSI",
+  "address": "B-23, Nehru Apartment, Nehru Nagar, Near Nasirpur Railway Crossing Ghaziabad 201001",
+  "twoDay": false,
+  "lat": 28.666,
+  "lng": 77.44
+ },
+ {
+  "code": "N-23",
+  "place": "Ghaziabad",
+  "state": "Uttar Pradesh",
+  "name": "Vaishali Public Jr. High School",
+  "address": "3A - 216 Rachna Vaishali Ghaziabad 201019",
+  "twoDay": false,
+  "lat": 28.645,
+  "lng": 77.34
+ },
+ {
+  "code": "N-24",
+  "place": "Faridabad",
+  "state": "Haryana",
+  "name": "Faridabad Chapter of NIRC of ICSI",
+  "address": "“ICSI House”, Plot No. 1A, Sector 16A, Institutional Area, Faridabad – 121002",
+  "twoDay": false,
+  "lat": 28.412,
+  "lng": 77.321
+ },
+ {
+  "code": "N-25",
+  "place": "Faridabad",
+  "state": "Haryana",
+  "name": "Institute of Management & Technology, Faridabad",
+  "address": "Sector 86, Sai Dham Marg, Faridabad, 121002",
+  "twoDay": false,
+  "lat": 28.405,
+  "lng": 77.363
+ },
+ {
+  "code": "N-26",
+  "place": "Chandigarh",
+  "state": "Chandigarh",
+  "name": "Sri Guru Gobind Singh Collegiate Public School",
+  "address": "Sector 26, Chandigarh 160019",
+  "twoDay": false,
+  "lat": 30.736,
+  "lng": 76.803
+ },
+ {
+  "code": "N-27",
+  "place": "Hisar",
+  "state": "Haryana",
+  "name": "FC College for Women",
+  "address": "Parijat Chowk, Mohna Mandi, Near Devi Bhavan Mandir, Hisar 125001 (Haryana)",
+  "twoDay": false,
+  "lat": 29.154,
+  "lng": 75.723
+ },
+ {
+  "code": "N-28",
+  "place": "Panchkula",
+  "state": "Haryana",
+  "name": "Rotary Club of Panchkula",
+  "address": "I-12, Sector 12-A, Panchkula, Haryana 134112",
+  "twoDay": false,
+  "lat": 30.672,
+  "lng": 76.859
+ },
+ {
+  "code": "N-29",
+  "place": "Panipat",
+  "state": "Haryana",
+  "name": "Panipat Chapter of NIRC of ICSI",
+  "address": "1st Floor, Left Portion, above JSR Trading, Geeta Mandir Road, Panipat-132103 (Haryana)",
+  "twoDay": false,
+  "lat": 29.392,
+  "lng": 76.97
+ },
+ {
+  "code": "N-30",
+  "place": "Jalandhar",
+  "state": "Punjab",
+  "name": "Jalandhar Chapter of NIRC of ICSI",
+  "address": "C/o Counselling Cell, D.A.V College, Dayanand Nagar, Jalandhar 144008",
+  "twoDay": false,
+  "lat": 31.338,
+  "lng": 75.559
+ },
+ {
+  "code": "N-31",
+  "place": "Ludhiana",
+  "state": "Punjab",
+  "name": "Ludhiana Chapter of NIRC of ICSI",
+  "address": "II Floor, Canteen Building, Guru Nanak Institute of Management & Technology",
+  "twoDay": false,
+  "lat": 30.888,
+  "lng": 75.842
+ },
+ {
+  "code": "N-32",
+  "place": "Mohali",
+  "state": "Punjab",
+  "name": "Rotary Club Mohali",
+  "address": "Plot No-1, Sector 70, Mohali 160071",
+  "twoDay": false,
+  "lat": 30.697,
+  "lng": 76.717
+ },
+ {
+  "code": "N-33",
+  "place": "Ajmer",
+  "state": "Rajasthan",
+  "name": "Ajmer Chapter of NIRC of ICSI",
+  "address": "1936, \"Inder Villa\" New Kayasth Colony, Laxmi Nayan Lane, Lohagal Road, Ajmer 305001",
+  "twoDay": false,
+  "lat": 26.46,
+  "lng": 74.645
+ },
+ {
+  "code": "N-34",
+  "place": "Bhilwara",
+  "state": "Rajasthan",
+  "name": "Bhilwara Chapter of NIRC of ICSI",
+  "address": "ICSI House, Sector-8, Patel Nagar, Institutional Area, Bhilwara (Rajasthan) 311001",
+  "twoDay": false,
+  "lat": 25.35,
+  "lng": 74.63
+ },
+ {
+  "code": "N-35",
+  "place": "Jodhpur",
+  "state": "Rajasthan",
+  "name": "Jodhpur Chapter of NIRC of ICSI",
+  "address": "Plot No. 15-A, First Floor, City Tower, Opp. Dalda Building, 7th Chopasani Road Jodhpur Rajasthan 342001",
+  "twoDay": false,
+  "lat": 26.27,
+  "lng": 73.01
+ },
+ {
+  "code": "N-36",
+  "place": "Udaipur",
+  "state": "Rajasthan",
+  "name": "Udaipur Chapter of NIRC of ICSI",
+  "address": "ICSI House, Block A, Chitrakoot Nagar, Bhuwana, Udaipur, Rajasthan 313001",
+  "twoDay": false,
+  "lat": 24.61,
+  "lng": 73.71
+ },
+ {
+  "code": "N-37",
+  "place": "Agra",
+  "state": "Uttar Pradesh",
+  "name": "Agra Chapter of NIRC of ICSI",
+  "address": "Silver Point Building 3/2 G, Second Floor, Nehru Nagar, Agra 282002",
+  "twoDay": false,
+  "lat": 27.205,
+  "lng": 78
+ },
+ {
+  "code": "N-38",
+  "place": "Kanpur",
+  "state": "Uttar Pradesh",
+  "name": "Kanpur Chapter of NIRC of ICSI",
+  "address": "118/90, 2nd Floor, Gumti Plaza, Kaushalpuri, Gumti No,5, Kanpur 208012",
+  "twoDay": false,
+  "lat": 26.473,
+  "lng": 80.34
+ },
+ {
+  "code": "N-39",
+  "place": "Lucknow",
+  "state": "Uttar Pradesh",
+  "name": "Lucknow Chapter of NIRC of ICSI",
+  "address": "1/157, Vivek Khand, Gomti Nagar, Near Gomti Nagar Railway Station, Lucknow 226010",
+  "twoDay": false,
+  "lat": 26.86,
+  "lng": 80.995
+ },
+ {
+  "code": "N-40",
+  "place": "Varanasi",
+  "state": "Uttar Pradesh",
+  "name": "Little Flower House",
+  "address": "Plot No. 442, Kakarmatta, Varanasi 221010",
+  "twoDay": false,
+  "lat": 25.285,
+  "lng": 82.985
+ },
+ {
+  "code": "N-41",
+  "place": "Dehradun",
+  "state": "Uttarakhand",
+  "name": "Dehradun Chapter of NIRC of ICSI",
+  "address": "179, 2nd Floor, Vidya Palace, Aaraghar, Dehradun 248001",
+  "twoDay": false,
+  "lat": 30.31,
+  "lng": 78.045
+ }
+]
