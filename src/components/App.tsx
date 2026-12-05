@@ -19,19 +19,15 @@ export default function App() {
   const [shareUrl, setShareUrl] = useState(wa("ICSI NIRC 2026: find your polling booth in 30 seconds"));
 
   useEffect(() => {
-    const fromHash = () => {
-      const h = location.hash.slice(1) as Tab;
-      if (TABS.some((t) => t.id === h)) setTab(h);
-    };
-    fromHash();
-    window.addEventListener("hashchange", fromHash);
+    // Every load / reload opens on "Find my booth" at the top of the page.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    window.scrollTo(0, 0);
     setShareUrl(wa(`ICSI NIRC 2026: find your polling booth in 30 seconds 👉 ${location.href.split("#")[0]}`));
-    return () => window.removeEventListener("hashchange", fromHash);
   }, []);
 
   function go(t: Tab) {
     setTab(t);
-    history.replaceState(null, "", `#${t}`);
   }
 
   return (
