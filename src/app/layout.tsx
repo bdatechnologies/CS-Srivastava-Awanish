@@ -7,12 +7,16 @@ const font = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600
 const title = "Know Your Polling Booth · NIRC 2026 | CS Srivastava Awanish";
 const description = "Find your ICSI NIRC 2026 polling booth, timing and directions with your ACS / FCS membership number.";
 
+// What WhatsApp (and other link previews) show when the site is shared.
+const ogTitle = "Find your booth details | Initiative by CS Srivastava Awanish";
+const ogDescription = "Know your booth details for NIRC Elections of ICSI.";
+
 export const metadata: Metadata = {
   // Set NEXT_PUBLIC_SITE_URL to the live domain so WhatsApp previews show the poster.
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
   title,
   description,
-  openGraph: { title, description, images: [{ url: "/poster.jpg", width: 1054, height: 1492 }], type: "website" },
+  openGraph: { title: ogTitle, description: ogDescription, siteName: "CS Srivastava Awanish", images: [{ url: "/poster.jpg", width: 1054, height: 1492 }], type: "website" },
   icons: { icon: "/awanish.jpg" },
 };
 
