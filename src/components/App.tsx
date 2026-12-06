@@ -70,11 +70,11 @@ export default function App() {
           <section className="panel vote">
             <h2>Vote, Support &amp; Elect</h2>
             <div className="vote-who">
-              <img src={C.photo} alt={C.name} />
               <div>
                 <h3>{C.name}</h3>
                 <p>{C.degrees}</p>
               </div>
+              <img src={C.photo} alt={C.name} />
             </div>
             <div className="vote-band">
               <span className="vote-box"><BallotBox size={50} /></span>

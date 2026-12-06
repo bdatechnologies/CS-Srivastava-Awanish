@@ -101,7 +101,7 @@ a { color: inherit; }
 .hero-card { position: relative; justify-self: end; margin-right: 6px; }
 .hero-card img {
   width: clamp(120px, 24vw, 250px); aspect-ratio: 1 / 1.1; object-fit: cover; object-position: 50% 18%;
-  border-radius: 22px; background: #fff; transform: rotate(3deg); box-shadow: 0 20px 50px rgba(0,0,0,.35);
+  border-radius: 22px; background: #fff; transform: rotate(3deg) scaleX(-1); box-shadow: 0 20px 50px rgba(0,0,0,.35);
 }
 .ballot {
   position: absolute; left: clamp(-56px, -7vw, -30px); bottom: 18%; background: var(--navy); border: 2px solid #fff; border-radius: 14px;
@@ -215,7 +215,8 @@ a { color: inherit; }
 
 /* ---------- vote card ---------- */
 .vote-who { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
-.vote-who img { width: 84px; height: 92px; border-radius: 14px; object-fit: cover; object-position: 50% 20%; background: #fff; border: 3px solid #fff; box-shadow: 0 6px 18px rgba(10,35,80,.16); flex: none; }
+.vote-who img { width: 84px; height: 92px; border-radius: 14px; object-fit: cover; object-position: 50% 20%; background: #fff; border: 3px solid #fff; box-shadow: 0 6px 18px rgba(10,35,80,.16); flex: none; transform: scaleX(-1); }
+.vote-who > div { flex: 1; min-width: 0; }
 .vote-who h3 { font-size: 21px; font-weight: 800; letter-spacing: -.01em; }
 .vote-who p { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
 .vote-band {
