@@ -47,7 +47,7 @@ export default function FindBooth() {
   return (
     <>
       <form className="panel find" onSubmit={onSubmit} noValidate>
-        <h2>Find your booth</h2>
+        <h2>Find your assigned polling booth</h2>
         <div className="seg" role="radiogroup" aria-label="Membership type">
           {(["ACS", "FCS"] as Cat[]).map((c) => (
             <button
@@ -70,13 +70,13 @@ export default function FindBooth() {
           />
         </div>
         <p className={state.kind === "error" ? "hint err" : "hint"} role="status">
-          {state.kind === "error" ? state.msg : "Digits only, without ACS / FCS."}
+          {state.kind === "error" ? state.msg : ""}
         </p>
 
         <button className="btn primary block" disabled={state.kind === "loading"}>
-          {state.kind === "loading" ? <><span className="spin" aria-hidden />Searching…</> : <>Show my booth<span className="arrow" aria-hidden>→</span></>}
+          {state.kind === "loading" ? <><span className="spin" aria-hidden />Searching…</> : <>Find my polling booth<span className="arrow" aria-hidden>→</span></>}
         </button>
-        <p className="privacy"><Lock size={13} /> Checked in your browser. Nothing is stored.</p>
+        <p className="privacy"><Lock size={13} /> Your membership number is not stored.</p>
       </form>
 
       {state.kind === "found" && (
