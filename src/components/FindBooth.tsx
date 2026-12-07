@@ -1,7 +1,7 @@
 "use client";
 import { useRef, useState } from "react";
 import {
-  C, TIME_TEXT, Voter, addToCalendar, boothByCode, boothDateText, dirUrl, lookup, mapUrl, slipText, wa,
+  TIME_TEXT, Voter, addToCalendar, boothByCode, boothDateText, dirUrl, lookup, mapUrl, slipText, wa,
 } from "@/lib/data";
 import { Cal, Clock, Laptop, Lock, Nav, Pin, Print, WhatsApp } from "./Icons";
 
@@ -143,14 +143,6 @@ function Slip({ v }: { v: Voter }) {
         </div>
       </div>
     </section>
-    <div className="print-cand">
-      <img src={C.photo} alt="" />
-      <div>
-        <b>{C.name}</b>
-        <span>{C.degrees}</span>
-        <span>Candidate, Regional Council · NIRC of ICSI Election 2026</span>
-      </div>
-    </div>
     <p className="print-note">Printed from booth.awanish.net. This is an independent helper, not an official ICSI document. Please verify polling details with official ICSI communications & website.</p>
     </>
   );
