@@ -25,7 +25,7 @@ export const E = config.election;
 export const at = (iso: string, hm: string) => new Date(`${iso}T${hm}:00+05:30`);
 export const boothDays = (b: Booth) => (b.twoDay ? [E.day1, E.day2] : [E.day2]);
 export const boothDateText = (b: Booth) =>
-  b.twoDay ? "17 or 18 December 2026 (either day)" : "18 December 2026";
+  b.twoDay ? "17th and 18th December 2026" : "18 December 2026";
 export const TIME_TEXT = "8:00 AM to 8:00 PM";
 
 /* ---------- maps ---------- */

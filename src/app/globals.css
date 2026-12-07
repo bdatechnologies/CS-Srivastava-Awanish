@@ -276,13 +276,29 @@ a { color: inherit; }
   .vote-box { display: none; }
 }
 
-/* ---------- print: only the voter slip ---------- */
+/* ---------- print: only the voter slip, on one A4 page ---------- */
+.print-note, .print-cand, .print-m { display: none; }
+@page { size: A4 portrait; margin: 14mm; }
 @media print {
-  body { background: #fff; }
-  .topbar, .hero, .col-side, .foot, .find, .explore, .days-strip, .slip-actions, .perf { display: none !important; }
-  .main { display: block; padding: 0; }
-  .slip { box-shadow: none; border: 1px solid #ccc; animation: none; }
+  html, body { background: #fff !important; }
+  body * { box-shadow: none !important; text-shadow: none !important; }
+  .topbar, .hero, .col-side, .foot, .find, .explore, .guide, .days-strip, .slip-actions, .perf, .slip-foot, .evote a, #__next-build-watcher, nextjs-portal { display: none !important; }
+  .main { display: block; padding: 0; margin: 0; }
+  .wrap { max-width: none; padding: 0; }
+  .col-main { display: block; }
+  .slip { width: 100%; max-width: 170mm; margin: 0 auto; border: 1px solid #bbb; border-radius: 12px; overflow: hidden; animation: none; break-inside: avoid; page-break-inside: avoid; }
+  .slip-no { display: none; }
+  .print-m { display: inline; }
   .slip-head, .big-code, .ballot-chip { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .print-cand { display: flex; align-items: center; gap: 12px; width: 100%; max-width: 170mm; margin: 12px auto 0; box-sizing: border-box; break-inside: avoid; padding: 10px 12px; border: 1px solid #d5dbe6; border-radius: 10px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .print-cand img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; flex: none; }
+  .print-cand > div:nth-child(2) { flex: 1; display: grid; gap: 1px; }
+  .print-cand b { font-size: 14px; color: #0a2350; }
+  .print-cand span { font-size: 11.5px; color: #444; line-height: 1.35; }
+  .pc-ballot { text-align: center; padding: 4px 12px; border-radius: 8px; background: #0a2350; color: #ffd400; }
+  .pc-ballot small { display: block; font-size: 10px; font-weight: 700; color: #fff; }
+  .pc-ballot b { display: block; font-size: 24px; line-height: 1; color: #ffd400; }
+  .print-note { display: block; max-width: 170mm; margin: 10px auto 0; color: #555; font-size: 11px; line-height: 1.4; text-align: center; }
 }
 
 /* hero chip spans the full width above title + photo */

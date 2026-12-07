@@ -63,7 +63,8 @@ export default function App() {
             <div className="days-date"><Cal size={22} /><b>17 &amp; 18 December 2026</b></div>
             <ul className="days-list">
               <li><Clock size={17} /><span>8:00 AM to 8:00 PM</span></li>
-              <li><Info size={17} /><span>Delhi &amp; Gurugram booths may be on either day. All other booths and e-voting are on <b>18 Dec.</b></span></li>
+              <li><Info size={17} /><span>Voting at polling booth: Delhi &amp; Gurugram on <b>17th and 18th December 2026</b>; other locations in Northern Region on <b>18th December 2026</b>.</span></li>
+              <li><Info size={17} /><span>Remote electronic voting (only for eligible voters): all locations, <b>18th December 2026</b>.</span></li>
             </ul>
           </section>
 
@@ -95,7 +96,7 @@ export default function App() {
 
       <footer className="foot">
         <div className="wrap">
-          <p><b>Disclaimer:</b> This website is an independent initiative for the convenience of ICSI members. It is not an official website of ICSI. Members are advised to verify polling information with official ICSI communications.</p>
+          <p><b>Disclaimer:</b> This website is an independent initiative for the convenience of ICSI members. It is not an official website of ICSI. Members are advised to verify polling information with official ICSI communications & website.</p>
         </div>
       </footer>
     </>

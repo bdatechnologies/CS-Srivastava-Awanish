@@ -92,17 +92,18 @@ function Slip({ v }: { v: Voter }) {
   const b = v.b === "E" ? null : boothByCode.get(v.b);
 
   return (
+    <>
     <section className="slip" aria-live="polite">
       <header className="slip-head">
         <span>VOTER SLIP · NIRC 2026</span>
-        <span>{v.m}</span>
+        <span className="slip-no">{v.m}</span>
       </header>
       <div className="perf" aria-hidden />
 
       <div className="slip-body">
         <div className="who">
           <h3>{v.n || v.m}</h3>
-          {v.c && <p>{v.c}</p>}
+          <p>{v.c}<span className="print-m">{v.c ? " · " : ""}{v.m}</span></p>
         </div>
 
         {v.b === "E" ? (
@@ -141,11 +142,17 @@ function Slip({ v }: { v: Voter }) {
           <button className="btn ghost" type="button" onClick={() => window.print()}><Print />Print</button>
         </div>
       </div>
-
-      <footer className="slip-foot">
-        <span>Give your <b>1st Preference</b> to <b>{C.name}</b></span>
-        <span className="ballot-chip">Ballot No. {C.ballot}</span>
-      </footer>
     </section>
+    <div className="print-cand">
+      <img src={C.photo} alt="" />
+      <div>
+        <b>{C.name}</b>
+        <span>{C.degrees}</span>
+        <span>Candidate, Regional Council · NIRC of ICSI Election 2026</span>
+      </div>
+      <div className="pc-ballot"><small>Ballot No.</small><b>{C.ballot}</b></div>
+    </div>
+    <p className="print-note">Printed from booth.awanish.net. This is an independent helper, not an official ICSI document. Please verify polling details with official ICSI communications & website.</p>
+    </>
   );
 }

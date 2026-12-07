@@ -7,7 +7,7 @@ export const FAQ: { q: string; a: string; link?: { href: string; text: string } 
   },
   {
     q: "What are the polling dates and timings?",
-    a: "Polling is on 17 and 18 December 2026, from 8:00 AM to 8:00 PM. Booths in Delhi and Gurugram may be on either day. All other booths, and remote e-voting, are on 18 December.",
+    a: "Polling is on 17 and 18 December 2026, from 8:00 AM to 8:00 PM. Voting at a polling booth is on 17th and 18th December 2026 in Delhi and Gurugram, and on 18th December 2026 at other locations in the Northern Region. Remote electronic voting, for eligible voters only, is on 18th December 2026 at all locations.",
   },
   {
     q: "Should I choose ACS or FCS?",
@@ -32,7 +32,7 @@ export const FAQ: { q: string; a: string; link?: { href: string; text: string } 
   },
   {
     q: "Is this the official ICSI website?",
-    a: "No. This is an independent helper made for the convenience of ICSI members. Please verify polling information with official ICSI communications.",
+    a: "No. This is an independent helper made for the convenience of ICSI members. Please verify polling information with official ICSI communications & website.",
   },
 ];
 
