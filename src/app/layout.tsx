@@ -12,12 +12,11 @@ const ogTitle = "Find your booth details";
 const ogDescription = "Know your booth details for NIRC Elections of ICSI.";
 
 export const metadata: Metadata = {
-  // Set NEXT_PUBLIC_SITE_URL to the live domain so WhatsApp previews show the poster.
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://booth.awanish.net"),
   title,
   description,
   alternates: { canonical: "/" },
-  openGraph: { title: ogTitle, description: ogDescription, siteName: "CS Srivastava Awanish", images: [{ url: "/poster.jpg", width: 1054, height: 1492 }], type: "website" },
+  openGraph: { title: ogTitle, description: ogDescription, siteName: "CS Srivastava Awanish", type: "website" },
   icons: { icon: "/awanish.jpg" },
 };
 
