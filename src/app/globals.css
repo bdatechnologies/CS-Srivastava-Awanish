@@ -64,7 +64,7 @@ a { color: inherit; }
 .topbar { position: sticky; top: 0; z-index: 20; background: rgba(10, 35, 80, .95); backdrop-filter: saturate(160%) blur(10px); color: #fff; border-bottom: 1px solid rgba(255,255,255,.06); }
 .topbar-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
 .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.brand b { display: block; font-size: 15px; }
+.brand b { display: block; font-size: clamp(16px, 2.4vw, 20px); }
 .brand span { display: block; font-size: 12.5px; color: var(--sky); }
 .avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 22%; background: #fff; border: 2px solid var(--yellow); }
 
@@ -101,7 +101,7 @@ a { color: inherit; }
 .hero-card { position: relative; justify-self: end; margin-right: 6px; }
 .hero-card img {
   width: clamp(120px, 24vw, 250px); aspect-ratio: 1 / 1.1; object-fit: cover; object-position: 50% 18%;
-  border-radius: 22px; background: #fff; transform: rotate(3deg) scaleX(-1); box-shadow: 0 20px 50px rgba(0,0,0,.35);
+  border-radius: 22px; background: #fff; transform: scaleX(-1); box-shadow: 0 20px 50px rgba(0,0,0,.35);
 }
 .ballot {
   position: absolute; left: clamp(-56px, -7vw, -30px); bottom: 18%; background: var(--navy); border: 2px solid #fff; border-radius: 14px;
@@ -220,10 +220,11 @@ a { color: inherit; }
 .vote-who h3 { font-size: 21px; font-weight: 800; letter-spacing: -.01em; }
 .vote-who p { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
 .vote-band {
-  display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-radius: 14px; color: #fff;
+  display: flex; align-items: center; justify-content: center; gap: 20px; padding: 18px 20px; border-radius: 14px; color: #fff;
   background: linear-gradient(90deg, var(--navy), var(--navy-2));
 }
 .vote-box { color: var(--yellow); flex: none; }
+.vote-no { text-align: left; }
 .vote-no small { display: block; font-size: 14px; font-weight: 700; }
 .vote-no b { display: block; font-size: 52px; line-height: .95; font-weight: 800; color: var(--yellow); }
 .vote-div { align-self: stretch; width: 2px; background: rgba(255,255,255,.25); margin: 0 4px; }
@@ -271,6 +272,7 @@ a { color: inherit; }
 }
 @media (max-width: 380px) {
   .hero-card img { width: 110px; }
+  .ballot { left: -62px; bottom: 10%; }
   .vote-box { display: none; }
 }
 
@@ -308,3 +310,17 @@ a { color: inherit; }
   .help-text { flex: 1 1 calc(100% - 64px); }
   .help .btn { flex: 1 1 100%; max-width: none; white-space: nowrap; }
 }
+
+/* ---------- guide / FAQ ---------- */
+.guide h2 { font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
+.guide .faq-h { margin-top: 26px; }
+.steps { margin: 14px 0 0; padding-left: 22px; display: grid; gap: 8px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.steps b { color: var(--navy); }
+.faq { margin-top: 12px; display: grid; gap: 8px; }
+.faq details { border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.faq summary { cursor: pointer; padding: 13px 16px; font-weight: 700; font-size: 15px; line-height: 1.4; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; color: var(--muted); font-weight: 500; font-size: 20px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq p { padding: 0 16px 14px; color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.faq p a, .evote a { color: var(--blue, #1d4fa3); font-weight: 600; }

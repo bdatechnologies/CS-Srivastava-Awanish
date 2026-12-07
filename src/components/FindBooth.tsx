@@ -111,6 +111,7 @@ function Slip({ v }: { v: Voter }) {
             <div>
               <b>Remote e-voting</b>
               <p>Vote online with the login ICSI sends you. No booth visit needed.</p>
+              <p><a href="https://www.youtube.com/watch?v=R1sLRlRIUJw" target="_blank" rel="noopener"><u>Watch the remote e-voting process (video)</u></a></p>
             </div>
           </div>
         ) : (

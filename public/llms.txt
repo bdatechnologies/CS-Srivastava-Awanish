@@ -1,0 +1,18 @@
+# Know Your Polling Booth: ICSI NIRC Election 2026
+
+> A free helper for members of the Institute of Company Secretaries of India (ICSI) in the Northern India Regional Council (NIRC). Enter an ACS or FCS membership number to see the assigned polling booth, date, timing and directions, or the remote e-voting status, for the NIRC Regional Council election 2026.
+
+This is an independent helper site made for the convenience of ICSI members. It is not an official ICSI website. Members should verify polling information with official ICSI communications.
+
+## Key facts
+- Election: Regional Council election of the Northern India Regional Council (NIRC) of ICSI, 2026.
+- Polling dates: 17 and 18 December 2026, 8:00 AM to 8:00 PM.
+- Delhi and Gurugram booths may be on either day. All other booths and remote e-voting are on 18 December 2026.
+- Members assigned to remote e-voting vote online using the login sent by ICSI.
+- Who can use it: Associate (ACS) and Fellow (FCS) members of ICSI.
+- Privacy: the membership number is checked in the member's own browser and is not stored.
+
+## Pages
+- [Know your polling booth](https://booth.awanish.net/): booth lookup by membership number, list of all polling booths by state with search, a nearest-booth option and directions, and a FAQ.
+- [FAQ](https://booth.awanish.net/#faq): dates and timings, ACS vs FCS, remote e-voting, number not found, privacy.
+- [Remote e-voting process video](https://www.youtube.com/watch?v=R1sLRlRIUJw): a step-by-step walkthrough of voting online.

@@ -44,17 +44,18 @@ export function distanceKm(lat1: number, lng1: number, lat2: number, lng2: numbe
 
 /* ---------- sharing ---------- */
 export const VOTE_LINE = `Please give your 1st Preference to ${C.name.toUpperCase()} at Ballot No. ${C.ballot}`;
-export const wa = (text: string) => "https://wa.me/?text=" + encodeURIComponent(text);
+export const SITE_LINE = "Check your polling booth details in 30 sec at https://booth.awanish.net/";
+export const wa = (text: string) => "https://wa.me/?text=" + encodeURIComponent(text ? `${text}\n\n${SITE_LINE}` : SITE_LINE);
 
 export const boothShareText = (b: Booth) =>
-  `ICSI NIRC 2026 · Booth ${b.code}\n${b.name}\n${b.address}\nDate: ${boothDateText(b)}\nTiming: ${TIME_TEXT}\nMap: ${mapUrl(b)}\n\n${VOTE_LINE}`;
+  `ICSI NIRC 2026 · Booth ${b.code}\n${b.name}\n${b.address}\nDate: ${boothDateText(b)}\nTiming: ${TIME_TEXT}\nMap: ${mapUrl(b)}`;
 
 export function slipText(v: Voter) {
   if (v.b === "E")
-    return `My ICSI NIRC 2026 voting details (${v.m}): REMOTE E-VOTING on 18 December 2026, ${TIME_TEXT}, with the login ICSI sends me.\n\n${VOTE_LINE}`;
+    return `My ICSI NIRC 2026 voting details (${v.m}): REMOTE E-VOTING on 18 December 2026, ${TIME_TEXT}, with the login ICSI sends me.`;
   const b = boothByCode.get(v.b);
-  if (!b) return `My ICSI NIRC 2026 booth (${v.m}): ${v.b}\n\n${VOTE_LINE}`;
-  return `My ICSI NIRC 2026 polling details (${v.m})\nBooth: ${b.code}\n${b.name}, ${b.address}\nDate: ${boothDateText(b)}\nTiming: ${TIME_TEXT}\nMap: ${mapUrl(b)}\n\n${VOTE_LINE}`;
+  if (!b) return `My ICSI NIRC 2026 booth (${v.m}): ${v.b}`;
+  return `My ICSI NIRC 2026 polling details (${v.m})\nBooth: ${b.code}\n${b.name}, ${b.address}\nDate: ${boothDateText(b)}\nTiming: ${TIME_TEXT}\nMap: ${mapUrl(b)}`;
 }
 
 /* ---------- calendar ---------- */
