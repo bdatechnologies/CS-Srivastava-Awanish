@@ -98,6 +98,7 @@ a { color: inherit; }
 .hero p { color: #d3e1f7; font-size: clamp(14px, 2.2vw, 19px); max-width: 46ch; }
 .bar { display: block; width: 64px; height: 5px; border-radius: 3px; background: var(--yellow); margin-top: 16px; }
 
+.hero-name { margin-top: 12px; text-align: center; color: #fff; font-weight: 800; font-size: clamp(15px, 2.2vw, 22px); letter-spacing: -.01em; }
 .hero-card { position: relative; justify-self: end; margin-right: 6px; }
 .hero-card img {
   width: clamp(120px, 24vw, 250px); aspect-ratio: 1 / 1.1; object-fit: cover; object-position: 50% 18%;

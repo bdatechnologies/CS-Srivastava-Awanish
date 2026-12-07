@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/" },
-  openGraph: { title: ogTitle, description: ogDescription, siteName: "CS Srivastava Awanish", type: "website" },
+  openGraph: { title: ogTitle, description: ogDescription, siteName: "CS Srivastava Awanish", images: [{ url: "/og.png", width: 1200, height: 630, alt: "Know your polling booth, NIRC of ICSI Election 2026" }], type: "website" },
   icons: { icon: "/awanish.jpg" },
 };
 

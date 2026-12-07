@@ -40,6 +40,7 @@ export default function App() {
           </div>
           <div className="hero-card" aria-hidden>
             <img src={C.photo} alt="" />
+            <p className="hero-name">Awanish Srivastava</p>
           </div>
         </div>
       </header>
