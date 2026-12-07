@@ -150,7 +150,6 @@ function Slip({ v }: { v: Voter }) {
         <span>{C.degrees}</span>
         <span>Candidate, Regional Council · NIRC of ICSI Election 2026</span>
       </div>
-      <div className="pc-ballot"><small>Ballot No.</small><b>{C.ballot}</b></div>
     </div>
     <p className="print-note">Printed from booth.awanish.net. This is an independent helper, not an official ICSI document. Please verify polling details with official ICSI communications & website.</p>
     </>

@@ -3,8 +3,8 @@ import { useEffect, useState } from "react";
 import { C, wa } from "@/lib/data";
 import ExploreBooths from "./ExploreBooths";
 import FindBooth from "./FindBooth";
-import Guide from "./Guide";
-import { BallotBox, Cal, Clock, Doc, Info, Share, WhatsApp } from "./Icons";
+import { Faq } from "./Guide";
+import { Cal, Clock, Share, WhatsApp } from "./Icons";
 
 export default function App() {
   const shareUrl = wa("");
@@ -23,8 +23,7 @@ export default function App() {
           <div className="brand">
             <img src={C.photo} alt="" className="avatar" />
             <div>
-              <b>{C.name}</b>
-              <span>Regional Council Election Candidate of NIRC of ICSI - 2026</span>
+              <b>Awanish Srivastava</b>
             </div>
           </div>
           <a className="btn sm outline-light" href={shareUrl} target="_blank" rel="noopener"><Share size={15} />Share</a>
@@ -32,16 +31,15 @@ export default function App() {
       </div>
 
       <header className="hero">
-        <span className="watermark" aria-hidden>{C.ballot}</span>
         <div className="wrap hero-in">
           <div className="hero-copy">
             <h1>Know your <em>polling booth</em></h1>
-            <p>Find your polling booth, schedule and directions.</p>
+            <p>Find your polling booth, schedule and directions for elections of NIRC of ICSI - 2026</p>
+            <p className="hero-date"><Cal size={20} />17 &amp; 18 December 2026<span className="hero-sep" aria-hidden>|</span><Clock size={20} />8:00 AM to 8:00 PM</p>
             <i className="bar" aria-hidden />
           </div>
           <div className="hero-card" aria-hidden>
             <img src={C.photo} alt="" />
-            <div className="ballot"><small>Ballot No.</small><b>{C.ballot}</b></div>
           </div>
         </div>
       </header>
@@ -54,34 +52,26 @@ export default function App() {
           </div>
           <FindBooth />
           <ExploreBooths />
-          <Guide />
         </div>
 
         <aside className="col-side">
           <section className="panel days">
             <h2>Polling Days</h2>
-            <div className="days-date"><Cal size={22} /><b>17 &amp; 18 December 2026</b></div>
-            <ul className="days-list">
-              <li><Clock size={17} /><span>8:00 AM to 8:00 PM</span></li>
-              <li><Info size={17} /><span>Voting at polling booth: Delhi &amp; Gurugram on <b>17th and 18th December 2026</b>; other locations in Northern Region on <b>18th December 2026</b>.</span></li>
-              <li><Info size={17} /><span>Remote electronic voting (only for eligible voters): all locations, <b>18th December 2026</b>.</span></li>
-            </ul>
+            <p className="days-time"><Clock size={16} />Polling time: <b>8:00 AM to 8:00 PM</b></p>
+
+            <h3 className="days-h">Voting at polling booth</h3>
+            <div className="days-rows">
+              <div className="days-row"><span>Delhi &amp; Gurugram</span><b>17 &amp; 18 Dec</b></div>
+              <div className="days-row"><span>Other locations in Northern Region</span><b>18 Dec</b></div>
+            </div>
+
+            <h3 className="days-h">Remote e-voting</h3>
+            <div className="days-rows">
+              <div className="days-row"><span>All locations<small>Only for eligible voters</small></span><b>18 Dec</b></div>
+            </div>
           </section>
 
-          <section className="panel vote">
-            <div className="vote-who">
-              <div>
-                <h3>{C.name}</h3>
-                <p>{C.degrees}</p>
-              </div>
-              <img src={C.photo} alt={C.name} />
-            </div>
-            <div className="vote-band">
-              <span className="vote-box"><BallotBox size={50} /></span>
-              <div className="vote-no"><small>Ballot No.</small><b>{C.ballot}</b></div>
-            </div>
-            <a className="manifesto" href={C.manifestoUrl} target="_blank" rel="noopener"><Doc size={15} />Read the manifesto <span aria-hidden>→</span></a>
-          </section>
+          <Faq />
 
           <section className="panel help">
             <span className="help-ico"><WhatsApp size={26} /></span>

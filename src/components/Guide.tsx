@@ -19,16 +19,8 @@ export const FAQ: { q: string; a: string; link?: { href: string; text: string } 
     link: { href: EVOTE_VIDEO, text: "Watch the step-by-step remote e-voting video" },
   },
   {
-    q: "Can I find a booth near me, or browse all booths?",
-    a: "Yes. The Explore polling booths list shows every booth by state, can be searched by city, area or booth number, and can sort booths by distance when you allow your location. Each booth has a directions link.",
-  },
-  {
     q: "My membership number was not found. What should I do?",
     a: "Check that you picked the right type (ACS or FCS) and typed only the digits. If it still does not appear, confirm your details with ICSI directly, because this list may not include every member.",
-  },
-  {
-    q: "Is my membership number saved?",
-    a: "No. Your number is checked in your own browser and is not stored on any server.",
   },
   {
     q: "Is this the official ICSI website?",
@@ -45,7 +37,13 @@ export default function Guide() {
         <li><b>Enter the digits.</b> Only the number, without the letters.</li>
         <li><b>Read your slip.</b> Booth, address, date, timing and directions, or your e-voting status.</li>
       </ol>
+    </section>
+  );
+}
 
+export function Faq() {
+  return (
+    <section className="panel guide" aria-labelledby="faq">
       <h2 id="faq" className="faq-h">Common questions</h2>
       <div className="faq">
         {FAQ.map((f) => (

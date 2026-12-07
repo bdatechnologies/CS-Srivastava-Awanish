@@ -43,7 +43,6 @@ export function distanceKm(lat1: number, lng1: number, lat2: number, lng2: numbe
 }
 
 /* ---------- sharing ---------- */
-export const VOTE_LINE = `Please give your 1st Preference to ${C.name.toUpperCase()} at Ballot No. ${C.ballot}`;
 export const SITE_LINE = "Check your polling booth details in 30 sec at https://booth.awanish.net/";
 export const wa = (text: string) => "https://wa.me/?text=" + encodeURIComponent(text ? `${text}\n\n${SITE_LINE}` : SITE_LINE);
 
@@ -65,7 +64,7 @@ export function addToCalendar(v: Voter) {
   const st = E.start.replace(":", "") + "00", en = E.end.replace(":", "") + "00";
   const title = b ? `ICSI NIRC Election 2026 – Vote at booth ${b.code}` : "ICSI NIRC Election 2026 – Remote e-voting";
   const loc = b ? `${b.name}, ${b.address}` : "Online (ICSI e-voting)";
-  const details = `${b ? `Polling: ${boothDateText(b)}, ${TIME_TEXT}.` : `Remote e-voting: 18 December 2026, ${TIME_TEXT}.`} ${VOTE_LINE}.`;
+  const details = `${b ? `Polling: ${boothDateText(b)}, ${TIME_TEXT}.` : `Remote e-voting: 18 December 2026, ${TIME_TEXT}.`}`;
 
   if (/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)) {
     const esc = (s: string) => s.replace(/[,;]/g, (c) => "\\" + c);
