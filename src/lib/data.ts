@@ -18,7 +18,6 @@ export type Voter = { n: string; m: string; b: string; c: string };
 export const booths = boothsJson as Booth[];
 export const boothByCode = new Map(booths.map((b) => [b.code, b]));
 export const site = config;
-export const C = config.candidate;
 export const E = config.election;
 
 /* ---------- dates ---------- */
@@ -43,7 +42,10 @@ export function distanceKm(lat1: number, lng1: number, lat2: number, lng2: numbe
 }
 
 /* ---------- sharing ---------- */
-export const SITE_LINE = "Check your polling booth details in 30 sec at https://booth.awanish.net/";
+// Live address for shared messages: NEXT_PUBLIC_SITE_URL, else Vercel's production domain.
+const vercelHost = process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL;
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || (vercelHost ? `https://${vercelHost}` : "")).replace(/\/$/, "");
+export const SITE_LINE = "Check your polling booth details in 30 sec" + (SITE_URL ? ` at ${SITE_URL}/` : ".");
 export const wa = (text: string) => "https://wa.me/?text=" + encodeURIComponent(text ? `${text}\n\n${SITE_LINE}` : SITE_LINE);
 
 export const boothShareText = (b: Booth) =>

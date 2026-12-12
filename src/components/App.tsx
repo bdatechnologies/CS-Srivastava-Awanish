@@ -1,10 +1,10 @@
 "use client";
 import { useEffect, useState } from "react";
-import { C, wa } from "@/lib/data";
+import { wa } from "@/lib/data";
 import ExploreBooths from "./ExploreBooths";
 import FindBooth from "./FindBooth";
 import { Faq } from "./Guide";
-import { Cal, Clock, Share, WhatsApp } from "./Icons";
+import { BallotBox, Cal, Clock, Share, WhatsApp } from "./Icons";
 
 export default function App() {
   const shareUrl = wa("");
@@ -21,9 +21,9 @@ export default function App() {
       <div className="topbar">
         <div className="wrap topbar-in">
           <div className="brand">
-            <img src={C.photo} alt="" className="avatar" />
+            <span className="brand-ico" aria-hidden><BallotBox size={24} /></span>
             <div>
-              <b>Awanish Srivastava</b>
+              <b>Polling Booth Finder</b>
             </div>
           </div>
           <a className="btn sm outline-light" href={shareUrl} target="_blank" rel="noopener"><Share size={15} />Share</a>
@@ -37,10 +37,6 @@ export default function App() {
             <p>Find your polling booth, schedule and directions for elections of NIRC of ICSI - 2026</p>
             <p className="hero-date"><Cal size={20} />17 &amp; 18 December 2026<span className="hero-sep" aria-hidden>|</span><Clock size={20} />8:00 AM to 8:00 PM</p>
             <i className="bar" aria-hidden />
-          </div>
-          <div className="hero-card" aria-hidden>
-            <img src={C.photo} alt="" />
-            <p className="hero-name">Awanish Srivastava</p>
           </div>
         </div>
       </header>

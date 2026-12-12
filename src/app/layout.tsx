@@ -11,13 +11,15 @@ const description = "Company Secretaries: find your ICSI NIRC 2026 polling booth
 const ogTitle = "Find your booth details";
 const ogDescription = "Know your booth details for NIRC Elections of ICSI.";
 
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://booth.awanish.net"),
+  metadataBase: new URL(siteUrl),
   title,
   description,
   alternates: { canonical: "/" },
-  openGraph: { title: ogTitle, description: ogDescription, siteName: "CS Srivastava Awanish", images: [{ url: "/og.png", width: 1200, height: 630, alt: "Know your polling booth, NIRC of ICSI Election 2026" }], type: "website" },
-  icons: { icon: "/awanish.jpg" },
+  openGraph: { title: ogTitle, description: ogDescription, siteName: "Polling Booth Finder", images: [{ url: "/og.png", width: 1200, height: 630, alt: "Know your polling booth, NIRC of ICSI Election 2026" }], type: "website" },
 };
 
 export const viewport: Viewport = { themeColor: "#0a2350", width: "device-width", initialScale: 1 };

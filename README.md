@@ -16,7 +16,7 @@ npm run dev        # http://localhost:3000
 
 - Voter records are written to `public/voter-data/` encrypted and keyed by membership number. Only name, membership no., booth and city are kept. Mobile, email and address are never published.
 - Booth names, states and map coordinates live in `data/booth-details.json`. Coordinates are approximate and are used only to sort "Booth near me".
-- Candidate details, dates and the salt are in `site.config.json`. If you change the salt, run `npm run data` again.
+- Election dates and the salt are in `site.config.json`. If you change the salt, run `npm run data` again.
 
 ## Deploy (GitHub + Vercel)
 
@@ -31,7 +31,7 @@ npm run data          # regenerate from data/*.xlsx on your computer
 git add -A && git commit -m "Update voter data" && git push
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` in Vercel (Settings → Environment Variables) to the live address so WhatsApp previews show the poster.
+Set `NEXT_PUBLIC_SITE_URL` in Vercel (Settings → Environment Variables) to the live address so WhatsApp previews show the link image and shared messages include the site link.
 The site must be served over **https**, because the browser's decryption needs a secure page.
 
 Never commit `data/*.xlsx`: the raw voter list has members' phone numbers and emails. `.gitignore` already excludes it.

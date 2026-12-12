@@ -143,7 +143,7 @@ function Slip({ v }: { v: Voter }) {
         </div>
       </div>
     </section>
-    <p className="print-note">Printed from booth.awanish.net. This is an independent helper, not an official ICSI document. Please verify polling details with official ICSI communications & website.</p>
+    <p className="print-note">This is an independent helper, not an official ICSI document. Please verify polling details with official ICSI communications & website.</p>
     </>
   );
 }

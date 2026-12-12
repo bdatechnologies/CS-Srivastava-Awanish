@@ -66,7 +66,7 @@ a { color: inherit; }
 .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .brand b { display: block; font-size: clamp(20px, 3.4vw, 28px); line-height: 1.15; }
 .brand span { display: block; font-size: 12.5px; color: var(--sky); }
-.avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 22%; background: #fff; border: 2px solid var(--yellow); }
+.brand .brand-ico { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--yellow); color: var(--navy); }
 
 /* ---------- hero ---------- */
 .hero {
@@ -88,7 +88,7 @@ a { color: inherit; }
   background: linear-gradient(180deg, rgba(140,203,255,.15), rgba(140,203,255,0)); -webkit-background-clip: text; background-clip: text;
   pointer-events: none; user-select: none;
 }
-.hero-in { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; align-items: center; }
+.hero-in { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: center; }
 .eyebrow {
   display: inline-block; font-size: 12px; font-weight: 800; color: var(--yellow);
   padding: 5px 12px; border-radius: 999px; border: 1.5px solid var(--yellow); background: rgba(255, 214, 10, .08);
@@ -98,18 +98,6 @@ a { color: inherit; }
 .hero p { color: #d3e1f7; font-size: clamp(14px, 2.2vw, 19px); max-width: 46ch; }
 .bar { display: block; width: 64px; height: 5px; border-radius: 3px; background: var(--yellow); margin-top: 16px; }
 
-.hero-name { margin-top: 12px; text-align: center; color: #fff; font-weight: 800; font-size: clamp(15px, 2.2vw, 22px); letter-spacing: -.01em; }
-.hero-card { position: relative; justify-self: end; margin-right: 6px; }
-.hero-card img {
-  width: clamp(120px, 24vw, 250px); aspect-ratio: 1 / 1.1; object-fit: cover; object-position: 50% 18%;
-  border-radius: 22px; background: #fff; transform: scaleX(-1); box-shadow: 0 20px 50px rgba(0,0,0,.35);
-}
-.ballot {
-  position: absolute; left: clamp(-56px, -7vw, -30px); bottom: 18%; background: var(--navy); border: 2px solid #fff; border-radius: 14px;
-  padding: 6px 12px 5px; text-align: center; box-shadow: 0 12px 30px rgba(0,0,0,.4);
-}
-.ballot small { display: block; font-size: clamp(10px, 1.4vw, 13px); font-weight: 700; }
-.ballot b { display: block; font-size: clamp(30px, 5vw, 52px); line-height: 1; color: var(--yellow); font-weight: 800; }
 
 /* ---------- layout ---------- */
 .main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: 14px; padding-bottom: 28px; }
@@ -192,7 +180,6 @@ a { color: inherit; }
 .slip-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .slip-actions .btn { flex: 1 1 auto; }
 .slip-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 14px 20px; border-top: 1px dashed var(--line); font-size: 13.5px; background: linear-gradient(90deg, #fffbe6, #fbfcfe); }
-.ballot-chip { margin-left: auto; background: var(--navy); color: var(--yellow); font-weight: 800; padding: 5px 10px; border-radius: 8px; font-size: 12.5px; }
 
 /* ---------- explore booths ---------- */
 .search { display: flex; align-items: center; gap: 10px; border: 1.5px solid var(--line); border-radius: 12px; padding: 0 14px; margin: 12px 0; color: var(--muted); background: #fff; }
@@ -241,8 +228,6 @@ a { color: inherit; }
 .vote-div { align-self: stretch; width: 2px; background: rgba(255,255,255,.25); margin: 0 4px; }
 .vote-pref { font-size: 15px; line-height: 1.35; }
 .vote-pref b { display: block; font-size: 20px; color: var(--yellow); }
-.manifesto { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; font-weight: 700; font-size: 14px; color: var(--navy-3); text-decoration: none; }
-.manifesto:hover { text-decoration: underline; }
 
 /* ---------- help card ---------- */
 .help { display: flex; align-items: center; gap: 14px; padding: 16px 18px; }
@@ -260,7 +245,6 @@ a { color: inherit; }
 @media (min-width: 900px) {
   .hero { padding: 40px 0 44px; }
   .hero-in { gap: 40px; }
-  .hero-card { margin-right: 60px; }
   .main { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: start; gap: 20px; padding-top: 20px; }
   .col-main, .col-side { gap: 20px; }
   .col-side { position: sticky; top: 80px; }
@@ -282,8 +266,6 @@ a { color: inherit; }
   .big-code { width: 74px; height: 74px; font-size: 22px; }
 }
 @media (max-width: 380px) {
-  .hero-card img { width: 110px; }
-  .ballot { left: -62px; bottom: 10%; }
   .vote-box { display: none; }
 }
 
@@ -300,17 +282,16 @@ a { color: inherit; }
   .slip { width: 100%; max-width: 170mm; margin: 0 auto; border: 1px solid #bbb; border-radius: 12px; overflow: hidden; animation: none; break-inside: avoid; page-break-inside: avoid; }
   .slip-no { display: none; }
   .print-m { display: inline; }
-  .slip-head, .big-code, .ballot-chip { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slip-head, .big-code { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .print-note { display: block; max-width: 170mm; margin: 10px auto 0; color: #555; font-size: 11px; line-height: 1.4; text-align: center; }
 }
 
-/* hero chip spans the full width above title + photo */
+/* hero chip spans the full width above the title */
 .hero-in > .eyebrow { grid-column: 1 / -1; justify-self: start; white-space: nowrap; }
 .hero-in > .eyebrow + .hero-copy h1 { margin-top: 4px; }
 @media (min-width: 900px) {
   .hero-in { grid-template-rows: auto auto; }
   .hero-in > .eyebrow { grid-column: 1; }
-  .hero-card { grid-row: 1 / span 2; grid-column: 2; }
 }
 @media (max-width: 560px) {
   .panel { padding: 18px; }
