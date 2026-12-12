@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site-url";
 
 const font = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], display: "swap" });
 
@@ -11,11 +12,9 @@ const description = "Company Secretaries: find your ICSI NIRC 2026 polling booth
 const ogTitle = "Find your booth details";
 const ogDescription = "Know your booth details for NIRC Elections of ICSI.";
 
-const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL || "http://localhost:3000"),
   title,
   description,
   alternates: { canonical: "/" },
